@@ -1,0 +1,79 @@
+.body {
+    width: 100%;
+    background-color: #FFFFFF;
+}
+
+.ourService{
+    display: flexbox;
+    justify-content: center;
+    align-items: center;
+    margin-top: 60px;
+    margin-bottom: 100px;
+}
+
+.ourService h1{
+    margin-bottom: 50px;
+    font-size: 40px;
+}
+
+.ourSpecialists{
+    display: flexbox;
+    justify-content: center;
+    align-items: center;
+    margin-top: 60px;
+    margin-bottom: 100px;
+}
+
+.ourSpecialists h1{
+    margin-bottom: 50px;
+    font-size: 40px;
+}
+
+
+#cardSection{
+    gap: 60px;
+    margin-top: 40px;
+}
+
+#cardSection2{
+    gap: 60px;
+    margin-top: 40px;
+    width: 100%;
+}
+
+
+#homecard1, #homecard3{
+    background: #F3F3Fe;
+    border-radius: 11px;
+    width: 20em;
+}
+
+#homecard2{
+    background: #252774;
+    color: #FFFFFF;
+    border-radius: 11px;
+    width: 20em;
+}
+
+.buttonClass{
+    padding-left: 2.5em;
+    display: block;
+    margin: auto;
+    border-radius: 25px;
+    border: none;
+    color: #FFFFFF;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.footer-list ul{
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.f-logo {
+    transform: scale(0.6);
+    margin: 0;
+    height: 90px;
+    padding-left: 0px;
+}

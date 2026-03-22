@@ -1,0 +1,26 @@
+#search-container {
+    position: relative;
+    z-index: 50;
+  }
+  
+  #search-container input {
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+    background-color: #242775;
+    color: white;
+    border-radius: 5px;
+  }
+
+  #search-container input::placeholder{
+    color: white;
+  }
+  
+  #search-container input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 5px rgba(37, 99, 235, 0.5);
+  }
+  
+  #search-container div[role="listbox"] {
+    max-height: 12rem;
+    overflow-y: auto;
+    border-radius: 0.5rem;
+  }

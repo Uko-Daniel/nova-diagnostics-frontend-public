@@ -1,0 +1,64 @@
+/* navbar.css */
+.navbar {
+    background-color: #ffffff;
+    width: 100%;
+    z-index: 10;
+  }
+  
+  /* Logo styles */
+  .logo {
+    transform: scale(0.6);
+    margin: 0;
+    height: 90px;
+    padding-left: 0px;
+  }
+
+  .s-logo {
+    transform: scale(.6);
+    margin: 0;
+    height: 90px;
+    padding-left: 2px;
+  }
+  
+  /* Base link styles */
+  .inactive-link {
+    position: relative;
+    padding-bottom: 4px;
+    color: #000; /* or your preferred color */
+    transition: color 0.3s ease;
+  }
+  
+  .inactive-link:hover {
+    color: #242775;
+  }
+  
+  /* Active link styling */
+  .active-link {
+    position: relative;
+    padding-bottom: 4px;
+    color: #242775;
+  }
+  
+  /* Underline animation on active link */
+  .active-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background-color: rgb(225, 11, 11);
+    animation: underline 0.3s forwards;
+  }
+  
+  @keyframes underline {
+    to {
+      width: 100%;
+    }
+  }
+  
+  /* Adjust list item spacing */
+  .navbar ul li {
+    padding: 10px;
+  }
+  

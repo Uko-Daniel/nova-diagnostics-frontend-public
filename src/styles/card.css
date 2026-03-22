@@ -1,0 +1,48 @@
+.card {
+    width: 17em;
+    height: 22.5em;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  svg{
+    scale: 150%;
+    display: flexbox;
+    padding-left: 75px;
+    padding-top: 40px;
+  }
+
+  .card h3{
+    font-weight: bold;
+    text-align: center;
+    width: auto;
+    padding-left: 40px;
+  }
+
+  .card .info {
+    font-weight: 400;
+    display: block;
+    text-align: center;
+    margin: 1em;
+    padding-left: 35px;
+  }
+
+  .card .img {
+    width: 4.8em;
+    height: 4.8em;
+    border-radius: 15px;
+    margin: auto;
+  }
+
+  .card .button {
+    padding-top: 0.8em;
+    padding-left: 3em;
+    display: block;
+    margin: auto;
+    border-radius: 25px;
+    border: none;
+    color: #252774;
+    font-weight: bold;
+    text-decoration: underline;
+  }

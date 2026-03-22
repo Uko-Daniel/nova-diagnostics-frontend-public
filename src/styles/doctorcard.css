@@ -1,0 +1,50 @@
+.doctorcard {
+    width: 20em;
+    height: 19.5em;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    background-color: #F3F3Fe;
+    padding: 20px;
+    padding-top: 20px;
+  }
+  
+  .profile{
+    display: flex;
+    margin-left: 10px;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .name {
+    font-weight: bold;
+    text-align: center;
+    display: block;
+    font-size: 1em;
+  }
+
+  .specialty {
+    text-align:left;
+    display: block;
+    font-size: 1em;
+  }
+  
+  .doctorcard p {
+    font-weight: 400;
+    display: block;
+    text-align: left;
+    font-size: 0.8em;
+    color: #575757;
+    margin: 1em;
+  }
+
+  .doctorcard button {
+    display: block;
+    margin: auto;
+    border-radius: 25px;
+    border: none;
+    color: #252774;
+    font-weight: bold;
+    text-decoration: underline;
+  }
