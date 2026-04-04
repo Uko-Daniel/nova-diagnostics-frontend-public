@@ -21,7 +21,7 @@ const About = () => {
       <section className="py-16 bg-gray-50">
         <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 px-4 items-center">
           <img
-            src="http://localhost:3000/slide1.jpg"
+            src="/group.png"
             alt="Nova Diagnostics"
             className="rounded-xl object-cover w-full"
           />
